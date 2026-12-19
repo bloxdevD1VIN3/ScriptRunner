@@ -1,0 +1,11 @@
+# Personal user shortcuts
+shortcuts.json
+
+# Compiled binaries (distribute via GitHub Releases)
+*.exe
+*.exe.config
+
+# Windows & Editor files
+Thumbs.db
+.DS_Store
+.vscode/
